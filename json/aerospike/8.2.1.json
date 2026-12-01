@@ -300,6 +300,15 @@
           "dynamic": true,
           "enterpriseOnly": false
         },
+        "order-by-memory-limit": {
+          "type": "integer",
+          "default": 1073741824,
+          "minimum": 0,
+          "maximum": 9223372036854775807,
+          "description": "",
+          "dynamic": true,
+          "enterpriseOnly": false
+        },
         "os-group-perms": {
           "type": "boolean",
           "default": false,

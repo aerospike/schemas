@@ -1637,6 +1637,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
+        "required": ["storage-engine"],
         "properties": {
           "name": {
             "type": "string",
@@ -3312,7 +3313,8 @@
               "default": "sha-256",
               "description": "",
               "dynamic": false,
-              "enterpriseOnly": true
+              "enterpriseOnly": true,
+              "enum": ["sha-256", "sha-512"]
             },
             "user-dn-pattern": {
               "type": "string",

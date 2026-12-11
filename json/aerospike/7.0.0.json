@@ -1526,6 +1526,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
+        "required": ["storage-engine"],
         "properties": {
           "name": {
             "type": "string",
@@ -2113,7 +2114,7 @@
                 "default-ttl": {
                   "type": "integer",
                   "default": 0,
-                  "minimum": 0,
+                  "minimum": -1,
                   "maximum": 315360000,
                   "description": "",
                   "dynamic": true,
@@ -3112,7 +3113,8 @@
               "default": "sha-256",
               "description": "",
               "dynamic": false,
-              "enterpriseOnly": true
+              "enterpriseOnly": true,
+              "enum": ["sha-256", "sha-512"]
             },
             "user-dn-pattern": {
               "type": "string",
